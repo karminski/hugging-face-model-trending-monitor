@@ -26,7 +26,7 @@ LLM + Open-Meteo -^      |
 Copy-Item client\config.example.h client\config.h
 ```
 
-`client/config.h` 不会进入 git。`WIFI_SSID` 仍是 `your-ssid` 时，固件进入 DEMO 模式：不连接 Wi-Fi，用内置样例画四页，方便检查排版。改成真实的 SSID、密码和 `TRENDING_API_URL` 后重新烧录，才会每小时拉取服务端。
+`client/config.h` 不会进入 git。`WIFI_SSID` 仍是 `your-ssid` 时，固件进入 DEMO 模式：不连接 Wi-Fi，用内置样例画四页，方便检查排版。改成真实的 SSID 和密码后重新烧录，设备每小时从 `https://hf-trending.karminski.workers.dev/api/trending.tsv` 拉取热榜。这个分支不使用本地 Node 服务；`CALENDAR_API_URL` 留空，日历页关闭。
 
 ## 服务端
 

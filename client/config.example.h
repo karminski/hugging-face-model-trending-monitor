@@ -5,7 +5,6 @@
 
 #define WIFI_SSID "your-ssid"
 #define WIFI_PASSWORD "your-password"
-// Point both URLs at the LAN address of the machine running server/ (HTTP_HOST=0.0.0.0).
-#define TRENDING_API_URL "http://192.168.1.10:8787/api/trending.tsv"
-// Leave empty to disable the calendar page.
-#define CALENDAR_API_URL "http://192.168.1.10:8787/api/calendar/device.bin"
+// This branch talks to the deployed Worker. Calendar is local-only, so leave it empty.
+#define TRENDING_API_URL "https://hf-trending.karminski.workers.dev/api/trending.tsv"
+#define CALENDAR_API_URL ""
